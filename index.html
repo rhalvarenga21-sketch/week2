@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>WEEK2 GYM / Partners + WEEK2U — Todo mundo vende matrícula. A gente ajuda você a manter o aluno.</title>
+<meta name="description" id="metaDesc" content="Piloto fundador assistido de 4 semanas: WEEK2U guia o aluno novo nos primeiros 90 dias e WEEK2 GYM / Partners mostra à academia ativação, retorno na semana 2 e aluno em risco. Demo sem login.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Rafael — WEEK2 (by MyFitRout)">
+<meta name="theme-color" content="#07071a">
+<link rel="canonical" href="https://week2.myfitrout.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://week2.myfitrout.com/">
+<link rel="alternate" hreflang="en" href="https://week2.myfitrout.com/">
+<link rel="alternate" hreflang="x-default" href="https://week2.myfitrout.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WEEK2">
+<meta property="og:url" content="https://week2.myfitrout.com/">
+<meta property="og:locale" id="ogLocale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" id="ogTitle" content="WEEK2 GYM / Partners + WEEK2U — Todo mundo vende matrícula. A gente ajuda você a manter o aluno.">
+<meta property="og:description" id="ogDesc" content="Piloto fundador assistido de 4 semanas para academias: WEEK2U guia o aluno novo, WEEK2 GYM mostra quem ativou, quem voltou na semana 2 e quem está sumindo. Demo sem login.">
+<meta property="og:image" content="https://week2.myfitrout.com/assets/og-week2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aluna executando agachamento com halter em academia">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" id="twTitle" content="WEEK2 GYM / Partners + WEEK2U — Todo mundo vende matrícula. A gente ajuda você a manter o aluno.">
+<meta name="twitter:description" id="twDesc" content="A motivação faz começar. O WEEK2 faz continuar. Piloto fundador assistido de 4 semanas, com demo do WEEK2U sem login.">
+<meta name="twitter:image" content="https://week2.myfitrout.com/assets/og-week2.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"WEEK2 GYM / Partners + WEEK2U","url":"https://week2.myfitrout.com/","inLanguage":["pt-BR","en"],"description":"Camada de retenção para academias: WEEK2U guia o aluno novo nos primeiros 90 dias; WEEK2 GYM / Partners mostra ativação, retorno na semana 2 e aluno em risco.","publisher":{"@type":"Organization","name":"WEEK2","parentOrganization":{"@type":"Organization","name":"MyFitRout"},"founder":{"@type":"Person","name":"Rafael"}}}
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<!-- Analytics: eventos planejados — dataLayer.push({event:'demo_start'|'demo_step'|'pilot_cta_click'|'lang_toggle'|'roi_change'|'faq_open'}). Nenhum dado é enviado por esta página. -->
+<style>
+:root{color-scheme:dark;
+ --bg:#07071a;--bg2:#0b0b26;--surface:#10102e;--surface2:#16163d;--surface3:#1d1d4d;
+ --ink:#f4f4ff;--muted:#c3bdf0;--faint:#9a94cf;
+ --line:rgba(139,124,246,.34);--line-soft:rgba(139,124,246,.18);
+ --violet:#6d5cff;--violet2:#8b7cf6;--cyan:#2dd4ee;--teal:#2dd4bf;
+ --amber:#f5b301;--amber2:#ffd23f;--amber-ink:#231a00;--rose:#fb7185;
+ --grad:linear-gradient(92deg,#a78bfa,#7c8cf8 45%,#2dd4ee);
+ --radius:26px;--shadow:0 24px 60px rgba(0,0,0,.5)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;
+ background:radial-gradient(900px 520px at 88% -5%,rgba(109,92,255,.36),transparent 62%),
+ radial-gradient(760px 480px at -10% 30%,rgba(45,212,238,.12),transparent 60%),
+ radial-gradient(820px 560px at 105% 80%,rgba(124,58,237,.2),transparent 62%),
+ linear-gradient(180deg,var(--bg2),var(--bg) 360px);background-color:var(--bg);
+ padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+::selection{background:var(--violet);color:#fff}
+a{color:var(--cyan);font-weight:700}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+button{font:inherit;cursor:pointer;min-height:44px}
+img{max-width:100%;height:auto;display:block}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.preview-bar{background:rgba(7,7,26,.92);border-bottom:1px solid var(--line-soft);font-size:.88rem;padding:8px 0;color:var(--muted)}
+.preview-bar .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.preview-bar b{color:var(--amber2)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--muted);padding:6px 16px;font-weight:800;font-size:.85rem;min-height:44px}
+.lang button[aria-pressed="true"]{background:var(--violet);color:#fff}
+.topbar{padding:18px 0 4px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-weight:900;font-size:1.3rem;letter-spacing:-.02em;margin:0}
+.brand .grad{font-style:italic}
+.brand small{display:block;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:700}
+nav.main{display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{color:var(--muted);text-decoration:none;font-weight:700;font-size:.95rem;padding:10px 12px;border-radius:999px}
+nav.main a:hover{color:var(--ink);background:rgba(22,22,61,.8)}
+.btn{border-radius:999px;border:1.5px solid transparent;padding:15px 30px;font-weight:800;font-size:1rem;text-decoration:none;
+ display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:transform .15s,box-shadow .15s,background .15s;text-align:center}
+.btn:hover{transform:translateY(-1px)}
+.btn.amber{background:linear-gradient(180deg,var(--amber2),var(--amber));color:var(--amber-ink);box-shadow:0 10px 38px rgba(245,179,1,.4)}
+.btn.violet{background:linear-gradient(180deg,#7c6cff,var(--violet));color:#fff;box-shadow:0 10px 36px rgba(109,92,255,.5)}
+.btn.ghost{background:rgba(16,16,46,.55);border-color:var(--line);color:var(--ink)}
+.btn.small{padding:11px 22px;font-size:.94rem}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:rgba(22,22,61,.72);
+ border-radius:999px;padding:8px 18px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal);flex:none}
+.hero{padding:38px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:46px;align-items:center}
+h1{font-size:clamp(2.3rem,5vw,3.75rem);line-height:1.06;letter-spacing:-.025em;margin:20px 0 18px;font-weight:900}
+h1 .it{font-style:italic}
+.lede{font-size:1.15rem;color:var(--muted);max-width:33em;margin:0 0 26px}
+.lede b{color:var(--ink)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:20px}
+.hero-points{list-style:none;margin:0;padding:0;display:grid;gap:9px;color:var(--muted);font-size:.98rem}
+.hero-points li{display:flex;gap:11px;align-items:baseline}
+.hero-points .tick{color:var(--teal);font-weight:900;flex:none}
+.motivation{padding:10px 0 6px}
+.mot-band{display:grid;grid-template-columns:1.15fr .85fr;gap:18px 44px;align-items:center;border:1px solid rgba(245,179,1,.45);border-radius:32px;padding:34px 38px;background:linear-gradient(140deg,rgba(245,179,1,.13),rgba(109,92,255,.16) 55%,rgba(16,16,46,.72));box-shadow:0 24px 54px rgba(0,0,0,.35)}
+.mot-label{grid-column:1/-1;margin:0;font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2)}
+.mot-line{margin:0;font-size:clamp(1.85rem,3.8vw,2.85rem);line-height:1.12;letter-spacing:-.02em;font-weight:900}
+.mot-line .it{font-style:italic}
+.mot-support{margin:0;color:var(--muted);font-size:1.06rem;line-height:1.6}
+section{padding:52px 0}
+.sec-head{max-width:44em;margin-bottom:30px}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.12;letter-spacing:-.02em;margin:14px 0 12px;font-weight:900}
+h2 .it{font-style:italic}
+.sec-head p{color:var(--muted);margin:0;font-size:1.05rem}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-soft);border-radius:var(--radius);padding:26px}
+.card h3{margin:0 0 8px;font-size:1.18rem}
+.card p{color:var(--muted);margin:0 0 12px;font-size:.97rem}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem;display:grid;gap:5px}
+.card .tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--faint);margin-bottom:14px}
+.card.hot{border-color:var(--violet2);box-shadow:0 0 0 1px var(--violet2),0 24px 50px rgba(109,92,255,.35);background:linear-gradient(180deg,var(--surface3),var(--surface2))}
+.card.hot .tag{background:linear-gradient(180deg,var(--amber2),var(--amber));color:var(--amber-ink);border-color:transparent}
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:rgba(16,16,46,.66);border:1px solid var(--line-soft);border-radius:20px;padding:20px}
+.step .when{font-weight:900;font-style:italic;font-size:1.05rem}
+.step p{color:var(--muted);font-size:.92rem;margin:6px 0 0}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch}
+.pilot{background:linear-gradient(150deg,#241a5e,var(--surface) 60%);border:1px solid var(--violet2);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+.pilot h3{font-size:1.5rem;margin:0 0 10px;font-weight:900}
+.pilot p{color:var(--muted)}
+.pilot ul{margin:14px 0;padding-left:20px;color:var(--muted);display:grid;gap:7px}
+.pilot ul b{color:var(--ink)}
+.roi{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px}
+.roi h3{margin:0 0 6px;font-size:1.25rem}
+.roi p{color:var(--muted);font-size:.95rem}
+.roi label{display:block;font-weight:700;margin:18px 0 6px;font-size:.95rem}
+.roi output{color:var(--amber2);font-weight:900}
+.roi input[type=range]{width:100%;accent-color:var(--amber);height:36px}
+.roi .result{margin-top:18px;background:rgba(7,7,26,.55);border:1px solid var(--line-soft);border-radius:16px;padding:16px 18px;font-size:1.02rem}
+.roi .result b{color:var(--teal);font-size:1.3rem}
+.report{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line-soft);border-radius:var(--radius);padding:28px}
+.report h3{margin:0 0 4px;font-size:1.25rem}
+.report .sub{color:var(--faint);font-size:.88rem;margin:0 0 18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:20px}
+.kpi{background:rgba(7,7,26,.5);border:1px solid var(--line-soft);border-radius:16px;padding:14px}
+.kpi .n{font-size:1.55rem;font-weight:900;line-height:1.1}
+.kpi .l{color:var(--muted);font-size:.82rem}
+.bars{display:grid;gap:12px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 52px;gap:12px;align-items:center;font-size:.9rem;color:var(--muted)}
+.bar{height:14px;border-radius:999px;background:rgba(139,124,246,.18);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:var(--grad)}
+.bar.amber i{background:linear-gradient(90deg,var(--amber),var(--amber2))}
+.note{color:var(--faint);font-size:.86rem;margin-top:16px}
+.wl{display:grid;grid-template-columns:.95fr 1.05fr;gap:22px;align-items:center}
+.wl img{border-radius:var(--radius);border:1px solid var(--line-soft);aspect-ratio:4/3;object-fit:cover;width:100%}
+.wl .stack{display:grid;gap:18px}
+details{background:rgba(16,16,46,.66);border:1px solid var(--line-soft);border-radius:18px;padding:4px 22px;margin-bottom:12px}
+summary{font-weight:800;cursor:pointer;padding:16px 0;min-height:44px}
+details p{color:var(--muted);margin:0 0 18px}
+.final{background:linear-gradient(150deg,#2a1c6e,var(--surface) 65%);border:1px solid var(--violet2);border-radius:32px;padding:40px;text-align:center;box-shadow:var(--shadow)}
+.final h2{margin-top:0}
+.final p{color:var(--muted);max-width:38em;margin:0 auto 24px}
+.msgbox{max-width:640px;margin:26px auto 0;text-align:left;background:rgba(7,7,26,.55);border:1px solid var(--line-soft);border-radius:18px;padding:18px}
+.msgbox label{font-weight:800;font-size:.9rem;display:block;margin-bottom:8px}
+.msgbox textarea{width:100%;min-height:110px;background:rgba(16,16,46,.8);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;font-size:.94rem;resize:vertical}
+.msgbox .row{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.copied{color:var(--teal);font-weight:700;font-size:.9rem}
+.demo-avail{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(45,212,191,.55);background:rgba(45,212,191,.12);color:#99f6e4;border-radius:999px;padding:7px 16px;font-size:.82rem;font-weight:800}
+.optin{max-width:760px;margin:28px auto 0;text-align:left;background:rgba(7,7,26,.55);border:1px solid var(--line-soft);border-radius:22px;padding:26px}
+.optin h3{margin:0 0 6px;font-size:1.35rem;font-weight:900}
+.optin .sub{color:var(--muted);margin:0 0 20px;font-size:.96rem}
+.optin-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:800;font-size:.9rem}
+.field label .opt{color:var(--faint);font-weight:600}
+.field input,.field textarea{width:100%;background:rgba(16,16,46,.85);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:.96rem;min-height:48px}
+.field textarea{min-height:84px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:var(--faint)}
+.optin .msgbox{max-width:none;margin:20px 0 0}
+.optin-note{color:var(--faint);font-size:.87rem;margin:14px 0 0}
+@media (max-width:640px){.optin-grid{grid-template-columns:1fr}.optin{padding:20px 16px}}
+footer{padding:34px 0 44px;color:var(--faint);font-size:.9rem;border-top:1px solid var(--line-soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.demo-zone{display:grid;justify-items:center;gap:14px}
+.phone{width:min(360px,100%);background:#0a0a24;border:1.5px solid var(--line);border-radius:42px;padding:14px;box-shadow:var(--shadow),0 0 70px rgba(109,92,255,.35)}
+.screen{background:linear-gradient(180deg,#14143c,#0d0d2c);border-radius:32px;min-height:560px;display:flex;flex-direction:column;overflow:hidden}
+.screen-head{padding:18px 20px 10px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.screen-head .who{font-size:.8rem;color:var(--faint);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.screen-head .title{font-weight:900;font-size:1.18rem;line-height:1.25}
+.demo-badge{flex:none;background:rgba(245,179,1,.16);border:1px solid var(--amber);color:var(--amber2);font-size:.68rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.screen-body{padding:6px 20px 18px;flex:1}
+.screen-foot{padding:12px 20px 20px;border-top:1px solid var(--line-soft)}
+.dots{display:flex;gap:6px;justify-content:center;margin-bottom:12px}
+.dots button{width:38px;height:44px;min-height:44px;border:0;background:transparent;display:grid;place-items:center;padding:0}
+.dots i{width:9px;height:9px;border-radius:50%;background:rgba(139,124,246,.35);display:block}
+.dots button[aria-current="true"] i{background:var(--amber2);box-shadow:0 0 10px var(--amber)}
+.demo-nav{display:flex;gap:10px}
+.demo-nav .btn{flex:1;padding:13px 10px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:rgba(22,22,61,.7);color:var(--muted);border-radius:999px;padding:10px 16px;font-weight:700;font-size:.9rem;min-height:44px}
+.chip[aria-pressed="true"]{background:var(--violet);border-color:var(--violet);color:#fff}
+.mini-label{font-size:.76rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:16px 0 6px}
+.mini-label:first-child{margin-top:2px}
+.screen-body p{color:var(--muted);font-size:.95rem;margin:6px 0}
+.screen-body p b{color:var(--ink)}
+.ex-list{display:grid;gap:10px;margin-top:10px}
+.ex{display:flex;gap:12px;align-items:center;background:rgba(22,22,61,.72);border:1px solid var(--line-soft);border-radius:16px;padding:13px 15px}
+.ex .num{width:34px;height:34px;flex:none;border-radius:11px;background:var(--violet);color:#fff;font-weight:900;display:grid;place-items:center}
+.ex .nm{font-weight:800;font-size:.96rem;line-height:1.3}
+.ex .dt{color:var(--faint);font-size:.83rem}
+.big-ex{background:rgba(22,22,61,.72);border:1px solid var(--line);border-radius:20px;padding:18px;text-align:center}
+.big-ex .nm{font-size:1.3rem;font-weight:900;line-height:1.25}
+.big-ex .presc{color:var(--amber2);font-weight:900;font-size:1.05rem;margin:6px 0}
+.cue{background:rgba(45,212,238,.1);border:1px solid rgba(45,212,238,.4);border-radius:14px;padding:12px 14px;font-size:.9rem;color:var(--muted);text-align:left;margin-top:12px}
+.cue b{color:var(--cyan)}
+.sets{display:flex;gap:8px;justify-content:center;margin:14px 0 4px}
+.set{width:52px;height:52px;border-radius:16px;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:900;color:var(--faint);background:rgba(7,7,26,.5)}
+.set.done{background:var(--teal);border-color:var(--teal);color:#04241d}
+.timer{font-size:2rem;font-weight:900;font-variant-numeric:tabular-nums;color:var(--cyan);min-height:1.3em}
+.alt-btn{width:100%;text-align:left;background:rgba(22,22,61,.72);border:1.5px solid var(--line);color:var(--ink);border-radius:16px;padding:15px 17px;font-weight:800;margin-top:10px}
+.alt-btn span{display:block;font-weight:500;color:var(--muted);font-size:.88rem;margin-top:2px}
+.alt-btn:hover{border-color:var(--cyan)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin:12px 0}
+.day{aspect-ratio:1;border-radius:12px;background:rgba(22,22,61,.72);border:1px solid var(--line-soft);display:grid;place-items:center;font-size:.72rem;font-weight:800;color:var(--faint)}
+.day.done{background:var(--violet);color:#fff;border-color:var(--violet)}
+.day.today{border-color:var(--amber2);color:var(--amber2)}
+.progress-track{height:12px;border-radius:999px;background:rgba(139,124,246,.2);overflow:hidden;margin:8px 0 4px}
+.progress-track i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--cyan));border-radius:999px}
+.mail{background:#f6f5ff;color:#17143d;border-radius:18px;padding:18px;font-size:.92rem}
+.mail .from{font-size:.78rem;color:#5b57a8;font-weight:700}
+.mail h4{margin:6px 0 8px;font-size:1.05rem;line-height:1.3}
+.mail p{color:#3d3a6e;font-size:.9rem}
+.mail .sig{margin-top:12px;font-weight:800;color:#17143d}
+.risk{display:flex;justify-content:space-between;gap:10px;background:rgba(251,113,133,.1);border:1px solid rgba(251,113,133,.45);border-radius:14px;padding:12px 14px;margin-top:10px;font-size:.9rem}
+.risk b{color:#fda4af}
+.demo-caption{color:var(--faint);font-size:.88rem;text-align:center;max-width:360px;margin:0}
+
+.duo{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch}
+.product{border-radius:32px;padding:32px;border:1px solid var(--line-soft);display:flex;flex-direction:column}
+.product.gym{background:linear-gradient(155deg,#2c1e72,var(--surface) 62%);border-color:var(--violet2);box-shadow:0 24px 54px rgba(109,92,255,.28)}
+.product.u{background:linear-gradient(155deg,#07303c,var(--surface) 62%);border-color:rgba(45,212,238,.55);box-shadow:0 24px 54px rgba(45,212,238,.14)}
+.product .for{font-size:.76rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 14px}
+.product .wordmark{font-size:clamp(2.1rem,4.4vw,3.2rem);font-weight:900;letter-spacing:-.035em;line-height:.98;margin:0}
+.product.gym .wordmark em{font-style:normal;color:var(--amber2)}
+.product.gym .wordmark small{display:block;font-size:.42em;letter-spacing:.22em;color:var(--muted);margin-top:8px}
+.product.u .wordmark em{font-style:italic;color:var(--cyan)}
+.product .role{font-size:1.28rem;font-weight:800;line-height:1.3;margin:18px 0 8px}
+.product p{color:var(--muted);margin:0 0 16px}
+.product .support{color:var(--ink);font-weight:700;line-height:1.45;background:rgba(45,212,238,.1);border:1px solid rgba(45,212,238,.35);border-radius:16px;padding:14px 16px}
+.product ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px;color:var(--muted)}
+.product li{display:flex;gap:11px;align-items:baseline}
+.product li b{color:var(--ink)}
+.product .tick{font-weight:900;flex:none}
+.product.gym .tick{color:var(--amber2)}
+.product.u .tick{color:var(--teal)}
+.product .btn{margin-top:auto;align-self:flex-start}
+.connector{display:grid;place-items:center}
+.connector span{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);border:1px solid var(--line);font-size:1.35rem;font-weight:900;color:var(--amber2)}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:22px;color:var(--muted);font-weight:700;text-align:center}
+.flow .fstep{background:rgba(16,16,46,.72);border:1px solid var(--line-soft);border-radius:999px;padding:10px 18px}
+.flow .fstep b{color:var(--ink)}
+.flow .arrow{color:var(--amber2);font-weight:900}
+.step.continue{border-color:rgba(45,212,191,.55);background:linear-gradient(160deg,rgba(45,212,191,.14),rgba(16,16,46,.66))}
+@media (max-width:900px){
+ .hero-grid,.split,.wl,.duo,.mot-band{grid-template-columns:1fr}
+ .mot-band{padding:26px 22px}
+ .connector span{transform:rotate(90deg)}
+ .flow{flex-direction:column}
+ .flow .arrow{transform:rotate(90deg)}
+ .cards3{grid-template-columns:1fr}
+ .journey{grid-template-columns:repeat(2,1fr)}
+ .kpis{grid-template-columns:repeat(2,1fr)}
+ .bar-row{grid-template-columns:104px 1fr 46px}
+ .final{padding:28px 20px}
+ section{padding:40px 0}
+ nav.main{display:none}
+}
+.hero-grid>*,.split>*,.duo>*,.wl>*,.cards3>*,.journey>*{min-width:0}
+.eyebrow,.demo-avail{max-width:100%}
+.eyebrow span:last-child,.demo-avail{overflow-wrap:break-word}
+.btn{white-space:normal;overflow-wrap:break-word}
+.phone{max-width:100%}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:20;background:var(--amber2);color:var(--amber-ink);font-weight:900;padding:12px 20px;border-radius:999px;text-decoration:none;transition:top .15s}
+.skip-link:focus{top:12px}
+.founder{padding:26px 0 6px}
+.founder-band{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;border:1px solid var(--line-soft);border-radius:32px;padding:34px 38px;background:linear-gradient(150deg,rgba(22,22,61,.9),rgba(16,16,46,.62))}
+.founder-mark{width:84px;height:84px;border-radius:26px;display:grid;place-items:center;font-size:2.1rem;font-weight:900;font-style:italic;color:#fff;background:linear-gradient(150deg,var(--violet),#4330c9);box-shadow:0 16px 36px rgba(109,92,255,.45)}
+.founder-label{margin:0 0 8px;font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.founder-quote{margin:0 0 12px;font-size:clamp(1.45rem,3vw,2.05rem);line-height:1.18;letter-spacing:-.02em;font-weight:900}
+.founder-quote .it{font-style:italic}
+.founder p.body{color:var(--muted);margin:0 0 14px;max-width:62em}
+.founder p.body b{color:var(--ink)}
+.founder-sign{margin:0;font-weight:900}
+.founder-sign span{color:var(--faint);font-weight:700}
+.founder-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.founder-chips span{border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.86rem;font-weight:700;color:var(--muted);background:rgba(7,7,26,.45)}
+.pilot-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 6px}
+.pilot-metrics div{background:rgba(7,7,26,.5);border:1px solid var(--line-soft);border-radius:15px;padding:12px 13px}
+.pilot-metrics b{display:block;font-size:.98rem;line-height:1.25}
+.pilot-metrics span{color:var(--faint);font-size:.8rem;line-height:1.35;display:block;margin-top:3px}
+.pilot-steps{display:grid;gap:8px;margin:16px 0 4px;color:var(--muted);font-size:.95rem}
+.pilot-steps div{display:flex;gap:11px;align-items:baseline}
+.pilot-steps .when{flex:none;font-weight:900;font-style:italic;color:var(--amber2);min-width:118px}
+.pilot-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.field .hint{color:#fda4af;font-size:.86rem;font-weight:700;margin:0}
+.field input[aria-invalid="true"]{border-color:var(--rose)}
+@media (max-width:900px){
+ .founder-band{grid-template-columns:1fr;padding:26px 22px}
+ .pilot-metrics{grid-template-columns:repeat(2,1fr)}
+ .pilot-steps .when{min-width:96px}
+}
+@media (max-width:560px){
+ .cta-row .btn,.pilot-ctas .btn{flex:1 1 100%}
+ .pilot-metrics{grid-template-columns:1fr 1fr}
+ .bar-row{grid-template-columns:92px 1fr 44px}
+}
+@media (max-width:420px){.journey{grid-template-columns:1fr}.screen{min-height:520px}.pilot-steps div{flex-direction:column;gap:0}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo" data-i18n="skip">Ir para o conteúdo</a>
+<div class="preview-bar"><div class="wrap">
+ <span data-i18n="preview"><b>Pilotos fundadores abertos</b> — demo do WEEK2U sem login. Veja, e opte pelo piloto abaixo.</span>
+ <span class="lang" role="group" aria-label="Language / Idioma">
+  <button type="button" id="langPt" aria-pressed="true" data-event="lang_toggle">PT</button>
+  <button type="button" id="langEn" aria-pressed="false" data-event="lang_toggle">EN</button>
+ </span>
+</div></div>
+
+<header class="topbar"><div class="wrap">
+ <p class="brand">WEEK<span class="grad">2</span> GYM<small data-i18n="brandSub">Partners · retenção de alunos</small></p>
+ <nav class="main" id="mainNav" aria-label="Seções">
+  <a href="#produtos" data-i18n="nav1">Os dois produtos</a>
+  <a href="#jornada" data-i18n="nav2">Jornada 90 dias</a>
+  <a href="#piloto" data-i18n="nav3">Piloto</a>
+  <a href="#relatorio" data-i18n="nav4">Relatório</a>
+  <a href="#faq">FAQ</a>
+ </nav>
+</div></header>
+
+<main id="conteudo">
+<section class="hero"><div class="wrap hero-grid">
+ <div>
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">WEEK2 GYM / Partners · Retenção de aluno novo</span></span>
+  <h1 data-i18n="h1">Todo mundo vende matrícula. <span class="it grad">A gente ajuda você a manter o aluno.</span></h1>
+  <p class="lede" data-i18n="lede">Coloque o <b>WEEK2U</b> na mão dos alunos novos por <b>4 semanas</b> e veja a diferença no chão da sua academia.</p>
+  <div class="cta-row">
+   <a class="btn amber" href="#demo" data-event="demo_start" data-i18n="ctaDemo">▶ Ver demo — WEEK2U, sem login</a>
+   <a class="btn ghost" href="#optin" data-event="pilot_cta_click" data-i18n="ctaTalk">Conversa de piloto · 15 min</a>
+  </div>
+  <ul class="hero-points">
+   <li><span class="tick">✓</span><span data-i18n="hp1"><b>WEEK2 GYM / Partners</b> é para a academia: piloto, relatório, aluno em risco e white label.</span></li>
+   <li><span class="tick">✓</span><span data-i18n="hp2"><b>WEEK2U</b> é para o aluno: treino do dia, técnica, alternativas e progresso no celular.</span></li>
+   <li><span class="tick">✓</span><span data-i18n="hp3">90 dias são a porta de entrada, não o fim: depois vêm novos ciclos de treino.</span></li>
+  </ul>
+ </div>
+
+ <div class="demo-zone" id="demo">
+  <span class="demo-avail" data-i18n="demoAvail">● Demo disponível agora — WEEK2U, sem login, sem cadastro</span>
+  <div class="phone" role="region" id="demoRegion" aria-label="Demo interativa do WEEK2U, sem login">
+   <div class="screen">
+    <div class="screen-head">
+     <div><div class="who" data-i18n="demoWho">WEEK2U · aluna fictícia</div>
+     <div class="title" id="demoTitle">Marina, 34 — semana 1</div></div>
+     <span class="demo-badge" data-i18n="demoBadge">Demo</span>
+    </div>
+    <div class="screen-body" id="demoBody" aria-live="polite"></div>
+    <div class="screen-foot">
+     <div class="dots" id="demoDots"></div>
+     <div class="demo-nav">
+      <button type="button" class="btn ghost" id="demoPrev" data-i18n="prev">← Voltar</button>
+      <button type="button" class="btn amber" id="demoNext" data-i18n="next">Continuar →</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <p class="demo-caption" data-i18n="demoCaption">Demo do <b>WEEK2U</b> (aluno), sem login e com dados fictícios. A última tela mostra a visão do <b>WEEK2 GYM</b>. Nada é salvo nem enviado.</p>
+ </div>
+</div></section>
+
+<section class="motivation" aria-label="Motivação e disciplina"><div class="wrap">
+ <div class="mot-band">
+  <p class="mot-label" data-i18n="motLabel">Motivação × disciplina</p>
+  <p class="mot-line" data-i18n="motH">A motivação faz começar. <span class="it grad">O WEEK2 faz continuar.</span></p>
+  <p class="mot-support" data-i18n="motP">Aluno novo não precisa de mais motivação. Precisa de uma rotina que consiga seguir — e de um motivo para voltar na semana 2.</p>
+ </div>
+</div></section>
+
+<section class="founder" aria-labelledby="founderH"><div class="wrap">
+ <div class="founder-band">
+  <div class="founder-mark" aria-hidden="true">R</div>
+  <div>
+   <p class="founder-label" data-i18n="founderLabel">Quem criou o WEEK2</p>
+   <h2 class="founder-quote" id="founderH" data-i18n="founderH">“Eu fui o aluno que <span class="it grad">sumiu na semana 2.</span>”</h2>
+   <p class="body" data-i18n="founderP">Sou o <b>Rafael</b>, brasileiro morando na Irlanda. Comecei como iniciante perdido no salão: na primeira semana a motivação estava alta; depois faltaram rotina, confiança e orientação. <b>Não sou profissional de exercício e não vendo treino</b> — criei a camada de retenção que eu queria ter tido. O <b>WEEK2U</b> guia o aluno nos primeiros 90 dias; o <b>WEEK2 GYM</b> mostra à academia quem está treinando, quem está sumindo e quem precisa de um empurrão.</p>
+   <p class="founder-sign">Rafael <span data-i18n="founderSign">· fundador do WEEK2 (by MyFitRout)</span></p>
+   <div class="founder-chips">
+    <span data-i18n="founderC1">Não substitui seus professores</span>
+    <span data-i18n="founderC2">Feito a partir da experiência do iniciante</span>
+    <span data-i18n="founderC3">Piloto acompanhado de perto, por mim</span>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section id="produtos"><div class="wrap">
+ <div class="sec-head">
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="prodEyebrow">Uma marca, dois produtos</span></span>
+  <h2 data-i18n="prodH2">A academia compra retenção. <span class="it grad">O aluno recebe orientação.</span></h2>
+  <p data-i18n="prodP">WEEK2 é a marca-mãe. Não são dois nomes para a mesma coisa: um fala com quem paga e gere, o outro com quem treina.</p>
+ </div>
+ <div class="duo">
+  <article class="product gym">
+   <p class="for" data-i18n="gymFor">Para a academia e parceiros · B2B</p>
+   <h3 class="wordmark">WEEK2 <em>GYM</em><small>/ PARTNERS</small></h3>
+   <p class="role" data-i18n="gymRole">O sistema de retenção do aluno novo.</p>
+   <p data-i18n="gymP">É o que a sua academia contrata. Você convida os iniciantes, acompanha quem ativou e quem está sumindo, e decide com relatório — sem trocar seu sistema de acesso e cobrança.</p>
+   <ul>
+    <li><span class="tick">✓</span><span data-i18n="gym1"><b>Piloto fundador</b> com revisão em 15–20 dias</span></li>
+    <li><span class="tick">✓</span><span data-i18n="gym2"><b>Relatório do gestor:</b> ativação, retorno na semana 2 e aluno em risco</span></li>
+    <li><span class="tick">✓</span><span data-i18n="gym3"><b>White label e serviço gerenciado</b> opcionais, com a marca da academia</span></li>
+   </ul>
+   <a class="btn amber" href="#piloto" data-event="pilot_cta_click" data-i18n="gymCta">Ver o piloto para academias</a>
+  </article>
+  <div class="connector" aria-hidden="true"><span>⇄</span></div>
+  <article class="product u">
+   <p class="for" data-i18n="uFor">Para o aluno final · via academia</p>
+   <h3 class="wordmark">WEEK2<em>U</em></h3>
+   <p class="role" data-i18n="uRole">Your first 90 days, guided.</p>
+   <p class="support" data-i18n="uSupport">O WEEK2U coloca poder e controle na mão do aluno — para ele entender o que funciona para ele e continuar voltando.</p>
+   <p data-i18n="uP">É o que o aluno abre no celular. Um guia de treino feito para ele: sabe o que fazer hoje, como executar, o que trocar se o aparelho estiver ocupado — e por que voltar.</p>
+   <ul>
+    <li><span class="tick">✓</span><span data-i18n="u1"><b>Treino do dia guiado:</b> técnica, séries, carga e descanso</span></li>
+    <li><span class="tick">✓</span><span data-i18n="u2"><b>Plano B na hora:</b> aparelho ocupado ou desconforto</span></li>
+    <li><span class="tick">✓</span><span data-i18n="u3"><b>Progresso e lembretes</b> do objetivo — e novos ciclos depois do dia 90</span></li>
+   </ul>
+   <a class="btn ghost" href="#demo" data-event="demo_start" data-i18n="uCta">Ver a demo do aluno</a>
+  </article>
+ </div>
+ <div class="flow">
+  <span class="fstep" data-i18n="flow1">1 · Academia convida pelo <b>WEEK2 GYM</b></span><span class="arrow" aria-hidden="true">→</span>
+  <span class="fstep" data-i18n="flow2">2 · Aluno treina no <b>WEEK2U</b></span><span class="arrow" aria-hidden="true">→</span>
+  <span class="fstep" data-i18n="flow3">3 · Gestor vê retorno e risco no <b>WEEK2 GYM</b></span>
+ </div>
+</div></section>
+
+<section id="diferenca"><div class="wrap">
+ <div class="sec-head">
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="diffEyebrow">Onde o WEEK2 entra</span></span>
+  <h2 data-i18n="diffH2">Sua academia já cobra e controla a catraca. <span class="it grad">Quem acompanha o treino?</span></h2>
+  <p data-i18n="diffP">São três coisas diferentes. O WEEK2 não compete com as duas primeiras: o <b>WEEK2U</b> fecha o buraco entre a ficha e a execução, e o <b>WEEK2 GYM</b> mostra à academia quem está desistindo.</p>
+ </div>
+ <div class="cards3">
+  <article class="card">
+   <span class="tag" data-i18n="lvl1Tag">Nível 1 · Você já tem</span>
+   <h3 data-i18n="lvl1H">App de acesso e gestão</h3>
+   <p data-i18n="lvl1P">Catraca, pagamento, agendamento, plano e comunicados.</p>
+   <ul><li data-i18n="lvl1a">Resolve a entrada do aluno</li><li data-i18n="lvl1b">Não ensina a treinar</li><li data-i18n="lvl1c">Não percebe quem sumiu</li></ul>
+  </article>
+  <article class="card">
+   <span class="tag" data-i18n="lvl2Tag">Nível 2 · Parcial</span>
+   <h3 data-i18n="lvl2H">Ficha de treino digital</h3>
+   <p data-i18n="lvl2P">O professor monta a ficha e o aluno consulta exercícios, séries e repetições.</p>
+   <ul><li data-i18n="lvl2a">Organiza o que fazer</li><li data-i18n="lvl2b">Aluno continua sozinho na execução</li><li data-i18n="lvl2c">Sem plano B quando o aparelho está ocupado</li></ul>
+  </article>
+  <article class="card hot">
+   <span class="tag" data-i18n="lvl3Tag">Nível 3 · WEEK2U + WEEK2 GYM</span>
+   <h3 data-i18n="lvl3H">Execução guiada + retenção</h3>
+   <p data-i18n="lvl3P">O aluno treina guiado no WEEK2U; a academia acompanha pelo WEEK2 GYM / Partners.</p>
+   <ul><li data-i18n="lvl3a">Técnica, séries, carga e descanso passo a passo</li><li data-i18n="lvl3b">Alternativa na hora: aparelho ocupado ou desconforto</li><li data-i18n="lvl3c">Progresso e lembretes no WEEK2U; alerta de sumiço no WEEK2 GYM</li></ul>
+  </article>
+ </div>
+</div></section>
+
+<section id="jornada"><div class="wrap">
+ <div class="sec-head">
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="jEyebrow">A jornada do iniciante</span></span>
+  <h2 data-i18n="jH2">90 dias para entrar no ritmo. <span class="it grad">Depois, novos ciclos.</span></h2>
+  <p data-i18n="jP">Janeiro traz a matrícula; a semana 2 traz o abandono. A jornada do WEEK2U atravessa esse vale com orientação — e o dia 90 não é o fim, é a troca de ciclo.</p>
+ </div>
+ <div class="journey">
+  <div class="step"><div class="when grad" data-i18n="s1w">Dia 1</div><p data-i18n="s1p">Onboarding curto: objetivo, nível, dias disponíveis e limitações. Primeiro treino já marcado.</p></div>
+  <div class="step"><div class="when grad" data-i18n="s2w">Semanas 1–2</div><p data-i18n="s2p">Treinos guiados e check-in leve para vencer a semana 2: o aluno termina sabendo o que fez — e quando volta.</p></div>
+  <div class="step"><div class="when grad" data-i18n="s3w">Dia 30</div><p data-i18n="s3p">Revisão do progresso contra o objetivo declarado. Ajuste de carga e de rotina.</p></div>
+  <div class="step"><div class="when grad" data-i18n="s4w">Dia 60</div><p data-i18n="s4p">Progressão planejada e newsletter de progresso com a marca da academia.</p></div>
+  <div class="step"><div class="when grad" data-i18n="s5w">Dia 90</div><p data-i18n="s5p">Fechamento do primeiro ciclo e nova meta. Não é uma despedida — é a virada para a fase Continue.</p></div>
+  <div class="step continue"><div class="when grad" data-i18n="s6w">Dia 91+ · Continue</div><p data-i18n="s6p">Novos ciclos no WEEK2U — força, hipertrofia, condicionamento ou manutenção — enquanto o WEEK2 GYM segue mostrando retorno e risco à academia.</p></div>
+ </div>
+</div></section>
+
+<section id="piloto"><div class="wrap">
+ <div class="sec-head">
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="pEyebrow">Piloto fundador assistido · 4 semanas</span></span>
+  <h2 data-i18n="pH2">Teste com os alunos novos de janeiro. <span class="it grad">Decida com número, não com achismo.</span></h2>
+ </div>
+ <div class="split">
+  <div class="pilot">
+   <h3 data-i18n="pilotH">Piloto fundador assistido — 4 semanas</h3>
+   <p data-i18n="pilotP">Pelo WEEK2 GYM / Partners, você convida os iniciantes de janeiro para o WEEK2U — quantos forem viáveis, até um teto combinado para suportarmos direito (sugerimos até 50 por unidade). Nós cuidamos da jornada do aluno; você acompanha o relatório.</p>
+   <ul>
+    <li data-i18n="pilot1"><b>Revisão em 15–20 dias:</b> ativação, primeiro treino concluído, retorno na semana 2 e alunos em risco.</li>
+    <li data-i18n="pilot2"><b>Sem trocar seu sistema atual:</b> o WEEK2 convive com seu app de acesso e gestão.</li>
+    <li data-i18n="pilot3"><b>Sem compromisso depois:</b> se os números não convencerem, o piloto termina e você fica com o relatório.</li>
+    <li data-i18n="pilot4"><b>Próximo passo, se funcionar:</b> WEEK2U white label, com nome, logo e cores da sua academia.</li>
+   </ul>
+   <div class="pilot-metrics" aria-label="Métricas simples do piloto">
+    <div><b data-i18n="pm1">Ativação</b><span data-i18n="pm1s">quantos convidados entraram</span></div>
+    <div><b data-i18n="pm2">1º treino</b><span data-i18n="pm2s">quantos concluíram o primeiro</span></div>
+    <div><b data-i18n="pm3">Retorno semana 2</b><span data-i18n="pm3s">quantos voltaram no vale do abandono</span></div>
+    <div><b data-i18n="pm4">Em risco</b><span data-i18n="pm4s">quem sumiu — e quem foi recuperado</span></div>
+   </div>
+   <div class="pilot-steps">
+    <div><span class="when" data-i18n="ps1w">Semana 0</span><span data-i18n="ps1">Convite por link/QR da sua unidade; aluno entra já ligado à turma do piloto.</span></div>
+    <div><span class="when" data-i18n="ps2w">Semanas 1–4</span><span data-i18n="ps2">Check-ins assistidos e lista de aluno em risco para sua equipe agir com um toque humano.</span></div>
+    <div><span class="when" data-i18n="ps3w">Dia 15–20</span><span data-i18n="ps3">Revisão com os números e, ao fim das 4 semanas, relatório simples para decidir sem achismo.</span></div>
+   </div>
+   <div class="pilot-ctas">
+    <a class="btn amber" href="#optin" data-event="pilot_cta_click" data-i18n="pilotCta">Optar pelo piloto fundador</a>
+    <a class="btn ghost" href="#demo" data-event="demo_start" data-i18n="ctaDemo2">▶ Ver demo</a>
+   </div>
+   <p class="note" data-i18n="pilotNote"><b>Sem promessa de retenção garantida</b> — ninguém honesto promete. O que prometemos: acompanhamento próximo, métricas simples e medir junto com você onde o aluno novo está desistindo.</p>
+  </div>
+  <div class="roi">
+   <h3 data-i18n="roiH">A conta que o dono faz</h3>
+   <p data-i18n="roiP">Arraste e veja quanto vale, por mês, segurar alguns alunos novos que hoje somem em silêncio.</p>
+   <label for="roiFee"><span data-i18n="roiFeeL">Mensalidade média do aluno</span>: <output id="roiFeeOut">€40</output></label>
+   <input type="range" id="roiFee" min="15" max="120" step="5" value="40" data-event="roi_change">
+   <label for="roiSaved"><span data-i18n="roiSavedL">Cancelamentos evitados por mês</span>: <output id="roiSavedOut">5</output></label>
+   <input type="range" id="roiSaved" min="1" max="30" step="1" value="5" data-event="roi_change">
+   <div class="result"><span data-i18n="roiResultL">Receita recorrente protegida:</span> <b id="roiResult">€200/mês</b><br>
+   <span data-i18n="roiResult2">É contra esse número que o custo do serviço deve ser comparado — não contra “mais um app”.</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="relatorio"><div class="wrap">
+ <div class="sec-head">
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="rEyebrow">WEEK2 GYM / Partners · Para o gestor</span></span>
+  <h2 data-i18n="rH2">Você enxerga quem ativou, quem voltou <span class="it grad">e quem está sumindo.</span></h2>
+  <p data-i18n="rP">Relatório simples, sem dashboard de foguete: as quatro perguntas que importam nas primeiras semanas do aluno novo.</p>
+ </div>
+ <div class="report">
+  <h3 data-i18n="repH">WEEK2 GYM — turma piloto, resumo da semana</h3>
+  <p class="sub" data-i18n="repSub">Exemplo ilustrativo com dados fictícios, no formato do relatório do piloto.</p>
+  <div class="kpis">
+   <div class="kpi"><div class="n">38</div><div class="l" data-i18n="kpi1">alunos convidados</div></div>
+   <div class="kpi"><div class="n">31</div><div class="l" data-i18n="kpi2">ativaram a jornada</div></div>
+   <div class="kpi"><div class="n">26</div><div class="l" data-i18n="kpi3">concluíram o 1º treino</div></div>
+   <div class="kpi"><div class="n" style="color:var(--rose)">4</div><div class="l" data-i18n="kpi4">em risco de sumir</div></div>
+  </div>
+  <div class="bars">
+   <div class="bar-row"><span data-i18n="bar1">Ativação</span><div class="bar"><i style="width:82%"></i></div><span>82%</span></div>
+   <div class="bar-row"><span data-i18n="bar2">1º treino concluído</span><div class="bar"><i style="width:68%"></i></div><span>68%</span></div>
+   <div class="bar-row"><span data-i18n="bar3">Retorno semana 2</span><div class="bar amber"><i style="width:57%"></i></div><span>57%</span></div>
+  </div>
+  <p class="note" data-i18n="repNote">Aluno em risco = ativou e não treina há 7+ dias. A lista vai para a sua equipe agir com um toque humano — a tecnologia aponta, a academia acolhe.</p>
+ </div>
+</div></section>
+
+<section><div class="wrap wl">
+ <img id="squatImg" src="img1.webp" alt="Aluna iniciante executando agachamento com halter em academia" loading="lazy" width="900" height="675">
+ <div class="stack">
+  <article class="card">
+   <span class="tag" data-i18n="wlTag">Depois do piloto</span>
+   <h3 data-i18n="wlH">White label: WEEK2U com a cara da sua academia</h3>
+   <p data-i18n="wlP">Nome, logo e cores da sua marca na jornada do aluno no WEEK2U, com “powered by WEEK2 GYM” discreto. Para o aluno, é um benefício da academia dele — não mais um app genérico no celular.</p>
+  </article>
+  <article class="card">
+   <span class="tag" data-i18n="msTag">WEEK2 GYM / Partners · Serviço gerenciado opcional</span>
+   <h3 data-i18n="msH">A gente opera, você recebe o relatório</h3>
+   <p data-i18n="msP">No WEEK2 GYM / Partners, operamos por você: newsletter de progresso lembrando o objetivo do aluno, lembretes, acompanhamento de aluno em risco e relatório para o gestor — com a comunicação da sua marca. Custo adicional, só se fizer sentido.</p>
+  </article>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+ <div class="sec-head">
+  <span class="eyebrow"><span class="dot"></span><span data-i18n="faqEyebrow">Perguntas diretas</span></span>
+  <h2 data-i18n="faqH2">O que toda academia <span class="it grad">pergunta antes.</span></h2>
+ </div>
+ <details data-event="faq_open"><summary data-i18n="q8">Minha academia é low-cost, de bairro ou do interior. Isso é para mim?</summary><p data-i18n="a8">É exatamente para você. Aluno de academia de bairro ou low-cost merece a mesma jornada guiada dos primeiros 90 dias que o de uma academia premium — e, com mensalidade menor, segurar quem já entrou vale ainda mais. O piloto é pequeno e assistido: começa numa unidade, com uma turma de alunos novos, sem trocar seu sistema.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q9">Vocês integram com meu sistema? E o white label, já vem?</summary><p data-i18n="a9">No piloto, não — e é de propósito. Começamos sem integração: convite por link/QR e relatório simples, para provar ativação e retorno na semana 2 sem projeto de TI. White label (WEEK2U com nome, logo e cores da sua academia) e integração com sua base vêm depois, se os números do piloto justificarem. Não vendemos como pronto o que ainda é etapa seguinte.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q11">Quanto custa?</summary><p data-i18n="a11">As condições do piloto fundador são combinadas na conversa de 15 minutos, conforme o tamanho da turma e da unidade — sem amarra depois. A comparação certa é com o custo dos cancelamentos que hoje acontecem em silêncio: use a conta acima e veja quanto vale segurar alguns alunos por mês.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q1">Isso substitui meus professores?</summary><p data-i18n="a1">Não. O WEEK2U cuida do iniciante entre um treino e outro — orientação de execução, constância e progresso. Avaliação, correção presencial e casos especiais continuam com a sua equipe, que ganha tempo para quem mais precisa.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q2">Já tenho app da academia. Preciso trocar?</summary><p data-i18n="a2">Não — e você não precisa trocar de sistema. Seu app atual continua cuidando de acesso, pagamento e agendamento; nada é migrado e sua equipe não aprende ferramenta nova no piloto. O WEEK2 entra na camada que falta: o aluno treina guiado no WEEK2U e você acompanha retenção e risco no WEEK2 GYM / Partners.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q6">Qual é a diferença entre WEEK2 GYM / Partners e WEEK2U?</summary><p data-i18n="a6">WEEK2 GYM / Partners é o produto da academia: piloto, convites, relatório, aluno em risco, white label e serviço gerenciado. WEEK2U é a experiência do aluno no celular: treino do dia, execução guiada, alternativas, progresso e lembretes. A academia distribui; o aluno treina; o gestor enxerga o resultado.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q7">E depois dos 90 dias, acaba?</summary><p data-i18n="a7">Não. Os primeiros 90 dias são a janela crítica de retenção e a porta de entrada. Depois, o aluno entra na fase Continue do WEEK2U, com novos ciclos de treino e metas, e a academia continua acompanhando retorno e risco pelo WEEK2 GYM.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q3">E a privacidade dos alunos?</summary><p data-i18n="a3">O aluno entra por convite da academia e consente com as mensagens da jornada. Coletamos só o necessário para guiar o treino e gerar o relatório agregado para o gestor — sem vender dados, sem spam.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q4">Quem dá suporte durante o piloto?</summary><p data-i18n="a4">Nós. No piloto fundador o acompanhamento é próximo e assistido: sua equipe recebe a lista de alunos em risco e o relatório; dúvidas do aluno sobre o WEEK2U chegam para a gente.</p></details>
+ <details data-event="faq_open"><summary data-i18n="q5">O que acontece depois dos 15–20 dias?</summary><p data-i18n="a5">Sentamos com os números: ativação, primeiro treino, retorno na semana 2 e alunos em risco. Se fizer sentido, seguimos para o WEEK2U white label e, se quiser, o serviço gerenciado do WEEK2 GYM / Partners. Se não fizer, o piloto encerra sem amarra.</p></details>
+</div></section>
+
+<section id="conversa"><div class="wrap">
+ <div class="final">
+  <h2 data-i18n="finalH">Janeiro é o mês em que sua academia <span class="it grad">ganha — ou perde — o aluno novo.</span></h2>
+  <p data-i18n="finalP">Uma conversa de 15 minutos para entender sua operação e desenhar o piloto fundador. Sem compromisso e sem apresentação de 40 slides.</p>
+  <div class="cta-row" style="justify-content:center;margin:0">
+   <a class="btn amber" href="#demo" data-event="demo_start" data-i18n="ctaDemo">▶ Ver demo — WEEK2U, sem login</a>
+   <a class="btn ghost" href="#optin" data-event="pilot_cta_click" data-i18n="ctaOptin">Optar pelo piloto fundador ↓</a>
+  </div>
+  <form class="optin" id="optin" novalidate>
+   <h3 data-i18n="optH">Optar pelo piloto / pedir a demo</h3>
+   <p class="sub" data-i18n="optP">Preencha e a página monta sua mensagem de pedido de piloto/demo, pronta para copiar ou abrir no seu email. É um pedido de conversa — sem compromisso e sem promessa de retenção garantida.</p>
+   <div class="optin-grid">
+    <div class="field"><label for="fName" data-i18n="fNameL">Seu nome</label>
+     <input id="fName" name="name" type="text" autocomplete="name" data-i18n-ph="fNamePh" placeholder="Ex.: Ana Silva"></div>
+    <div class="field"><label for="fGym" data-i18n="fGymL">Academia</label>
+     <input id="fGym" name="gym" type="text" autocomplete="organization" data-i18n-ph="fGymPh" placeholder="Ex.: Academia Exemplo"></div>
+    <div class="field"><label for="fCity" data-i18n="fCityL">Cidade / país</label>
+     <input id="fCity" name="city" type="text" autocomplete="address-level2" data-i18n-ph="fCityPh" placeholder="Ex.: Cork, Irlanda"></div>
+    <div class="field"><label for="fEmail" data-i18n="fEmailL">Seu email</label>
+     <input id="fEmail" name="email" type="email" autocomplete="email" aria-describedby="emailHint" data-i18n-ph="fEmailPh" placeholder="voce@academia.com"><p class="hint" id="emailHint" hidden></p></div>
+    <div class="field"><label for="fNew" data-i18n="fNewL">Alunos novos por mês (aprox.)</label>
+     <input id="fNew" name="newMembers" type="number" min="0" inputmode="numeric" data-i18n-ph="fNewPh" placeholder="Ex.: 40"></div>
+    <div class="field"><label for="fMsg"><span data-i18n="fMsgL">Mensagem</span> <span class="opt" data-i18n="fOpt">(opcional)</span></label>
+     <textarea id="fMsg" name="message" data-i18n-ph="fMsgPh" placeholder="Algo que devemos saber sobre sua academia?"></textarea></div>
+   </div>
+   <div class="msgbox">
+    <label for="pilotMsg" data-i18n="msgLabel">Mensagem gerada (edite à vontade)</label>
+    <textarea id="pilotMsg"></textarea>
+    <div class="row">
+     <button type="button" class="btn amber small" id="copyMsg" data-event="pilot_cta_click" data-i18n="copyBtn">Copiar mensagem</button>
+     <a class="btn ghost small" id="mailMsg" href="mailto:?subject=WEEK2%20GYM%20%2F%20Partners%20—%20pedido%20de%20piloto%2Fdemo" data-event="pilot_cta_click" data-i18n="mailBtn">Abrir no meu email</a>
+     <span class="copied" id="copied" hidden data-i18n="copied">Copiado ✓</span>
+    </div>
+   </div>
+   <p class="optin-note" data-i18n="optNote">Nada é enviado por esta página: você copia ou abre a mensagem no seu email e envia quando quiser. A demo do WEEK2U continua aberta acima, sem login.</p>
+  </form>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span>WEEK2 — <span data-i18n="foot1">WEEK2 GYM / Partners para academias · WEEK2U para o aluno.</span></span>
+ <span data-i18n="foot2">by MyFitRout · demo e relatório com dados fictícios · sem promessa de retenção garantida</span>
+</div></footer>
+
+<script>
+var I18N={
+pt:{preview:'<b>Pilotos fundadores abertos</b> — demo do WEEK2U sem login. Veja, e opte pelo piloto abaixo.',brandSub:'Partners · retenção de alunos',skip:'Ir para o conteúdo',navLabel:'Seções',demoRegionLabel:'Demo interativa do WEEK2U, sem login',squatAlt:'Aluna iniciante executando agachamento com halter em academia',metaTitle:'WEEK2 GYM / Partners + WEEK2U — Todo mundo vende matrícula. A gente ajuda você a manter o aluno.',metaDesc:'Piloto fundador assistido de 4 semanas: WEEK2U guia o aluno novo nos primeiros 90 dias e WEEK2 GYM / Partners mostra à academia ativação, retorno na semana 2 e aluno em risco. Demo sem login.',ogDesc:'Piloto fundador assistido de 4 semanas para academias: WEEK2U guia o aluno novo, WEEK2 GYM mostra quem ativou, quem voltou na semana 2 e quem está sumindo. Demo sem login.',
+nav1:'Os dois produtos',nav2:'Jornada 90 dias',nav3:'Piloto',nav4:'Relatório',
+eyebrow:'WEEK2 GYM / Partners · Retenção de aluno novo',
+h1:'Todo mundo vende matrícula. <span class="it grad">A gente ajuda você a manter o aluno.</span>',
+lede:'Coloque o <b>WEEK2U</b> na mão dos alunos novos por <b>4 semanas</b> e veja a diferença no chão da sua academia.',
+ctaDemo:'▶ Ver demo — WEEK2U, sem login',ctaDemo2:'▶ Ver demo',ctaTalk:'Conversa de piloto · 15 min',
+demoAvail:'● Demo disponível agora — WEEK2U, sem login, sem cadastro',
+hp1:'<b>WEEK2 GYM / Partners</b> é para a academia: piloto, relatório, aluno em risco e white label.',
+hp2:'<b>WEEK2U</b> é para o aluno: treino do dia, técnica, alternativas e progresso no celular.',
+hp3:'90 dias são a porta de entrada, não o fim: depois vêm novos ciclos de treino.',
+demoWho:'WEEK2U · aluna fictícia',demoBadge:'Demo',prev:'← Voltar',next:'Continuar →',restart:'↺ Recomeçar demo',
+demoCaption:'Demo do <b>WEEK2U</b> (aluno), sem login e com dados fictícios. A última tela mostra a visão do <b>WEEK2 GYM</b>. Nada é salvo nem enviado.',
+motLabel:'Motivação × disciplina',motH:'A motivação faz começar. <span class="it grad">O WEEK2 faz continuar.</span>',motP:'Aluno novo não precisa de mais motivação. Precisa de uma rotina que consiga seguir — e de um motivo para voltar na semana 2.',
+prodEyebrow:'Uma marca, dois produtos',prodH2:'A academia compra retenção. <span class="it grad">O aluno recebe orientação.</span>',
+prodP:'WEEK2 é a marca-mãe. Não são dois nomes para a mesma coisa: um fala com quem paga e gere, o outro com quem treina.',
+gymFor:'Para a academia e parceiros · B2B',gymRole:'O sistema de retenção do aluno novo.',
+gymP:'É o que a sua academia contrata. Você convida os iniciantes, acompanha quem ativou e quem está sumindo, e decide com relatório — sem trocar seu sistema de acesso e cobrança.',
+gym1:'<b>Piloto fundador</b> com revisão em 15–20 dias',gym2:'<b>Relatório do gestor:</b> ativação, retorno na semana 2 e aluno em risco',
+gym3:'<b>White label e serviço gerenciado</b> opcionais, com a marca da academia',gymCta:'Ver o piloto para academias',
+uFor:'Para o aluno final · via academia',uRole:'Your first 90 days, guided.',
+uSupport:'O WEEK2U coloca poder e controle na mão do aluno — para ele entender o que funciona para ele e continuar voltando.',
+uP:'É o que o aluno abre no celular. Um guia de treino feito para ele: sabe o que fazer hoje, como executar, o que trocar se o aparelho estiver ocupado — e por que voltar.',
+u1:'<b>Treino do dia guiado:</b> técnica, séries, carga e descanso',u2:'<b>Plano B na hora:</b> aparelho ocupado ou desconforto',
+u3:'<b>Progresso e lembretes</b> do objetivo — e novos ciclos depois do dia 90',uCta:'Ver a demo do aluno',
+flow1:'1 · Academia convida pelo <b>WEEK2 GYM</b>',flow2:'2 · Aluno treina no <b>WEEK2U</b>',flow3:'3 · Gestor vê retorno e risco no <b>WEEK2 GYM</b>',
+diffEyebrow:'Onde o WEEK2 entra',diffH2:'Sua academia já cobra e controla a catraca. <span class="it grad">Quem acompanha o treino?</span>',
+diffP:'São três coisas diferentes. O WEEK2 não compete com as duas primeiras: o <b>WEEK2U</b> fecha o buraco entre a ficha e a execução, e o <b>WEEK2 GYM</b> mostra à academia quem está desistindo.',
+lvl1Tag:'Nível 1 · Você já tem',lvl1H:'App de acesso e gestão',lvl1P:'Catraca, pagamento, agendamento, plano e comunicados.',
+lvl1a:'Resolve a entrada do aluno',lvl1b:'Não ensina a treinar',lvl1c:'Não percebe quem sumiu',
+lvl2Tag:'Nível 2 · Parcial',lvl2H:'Ficha de treino digital',lvl2P:'O professor monta a ficha e o aluno consulta exercícios, séries e repetições.',
+lvl2a:'Organiza o que fazer',lvl2b:'Aluno continua sozinho na execução',lvl2c:'Sem plano B quando o aparelho está ocupado',
+lvl3Tag:'Nível 3 · WEEK2U + WEEK2 GYM',lvl3H:'Execução guiada + retenção',lvl3P:'O aluno treina guiado no WEEK2U; a academia acompanha pelo WEEK2 GYM / Partners.',
+lvl3a:'Técnica, séries, carga e descanso passo a passo',lvl3b:'Alternativa na hora: aparelho ocupado ou desconforto',lvl3c:'Progresso e lembretes no WEEK2U; alerta de sumiço no WEEK2 GYM',
+jEyebrow:'A jornada do iniciante',jH2:'90 dias para entrar no ritmo. <span class="it grad">Depois, novos ciclos.</span>',
+jP:'Janeiro traz a matrícula; a semana 2 traz o abandono. A jornada do WEEK2U atravessa esse vale com orientação — e o dia 90 não é o fim, é a troca de ciclo.',
+s1w:'Dia 1',s1p:'Onboarding curto: objetivo, nível, dias disponíveis e limitações. Primeiro treino já marcado.',
+s2w:'Semanas 1–2',s2p:'Treinos guiados e check-in leve para vencer a semana 2: o aluno termina sabendo o que fez — e quando volta.',
+s3w:'Dia 30',s3p:'Revisão do progresso contra o objetivo declarado. Ajuste de carga e de rotina.',
+s4w:'Dia 60',s4p:'Progressão planejada e newsletter de progresso com a marca da academia.',
+s5w:'Dia 90',s5p:'Fechamento do primeiro ciclo e nova meta. Não é uma despedida — é a virada para a fase Continue.',
+s6w:'Dia 91+ · Continue',s6p:'Novos ciclos no WEEK2U — força, hipertrofia, condicionamento ou manutenção — enquanto o WEEK2 GYM segue mostrando retorno e risco à academia.',
+pEyebrow:'Piloto fundador assistido · 4 semanas',pH2:'Teste com os alunos novos de janeiro. <span class="it grad">Decida com número, não com achismo.</span>',
+pilotH:'Piloto fundador assistido — 4 semanas',
+pilotP:'Pelo WEEK2 GYM / Partners, você convida os iniciantes de janeiro para o WEEK2U — quantos forem viáveis, até um teto combinado para suportarmos direito (sugerimos até 50 por unidade). Nós cuidamos da jornada do aluno; você acompanha o relatório.',
+pilot1:'<b>Revisão em 15–20 dias:</b> ativação, primeiro treino concluído, retorno na semana 2 e alunos em risco.',
+pilot2:'<b>Sem trocar seu sistema atual:</b> o WEEK2 convive com seu app de acesso e gestão.',
+pilot3:'<b>Sem compromisso depois:</b> se os números não convencerem, o piloto termina e você fica com o relatório.',
+pilot4:'<b>Próximo passo, se funcionar:</b> WEEK2U white label, com nome, logo e cores da sua academia.',
+pilotCta:'Optar pelo piloto fundador',ctaOptin:'Optar pelo piloto fundador ↓',
+pilotNote:'<b>Sem promessa de retenção garantida</b> — ninguém honesto promete. O que prometemos: acompanhamento próximo, métricas simples e medir junto com você onde o aluno novo está desistindo.',pm1:'Ativação',pm1s:'quantos convidados entraram',pm2:'1º treino',pm2s:'quantos concluíram o primeiro',pm3:'Retorno semana 2',pm3s:'quantos voltaram no vale do abandono',pm4:'Em risco',pm4s:'quem sumiu — e quem foi recuperado',ps1w:'Semana 0',ps1:'Convite por link/QR da sua unidade; aluno entra já ligado à turma do piloto.',ps2w:'Semanas 1–4',ps2:'Check-ins assistidos e lista de aluno em risco para sua equipe agir com um toque humano.',ps3w:'Dia 15–20',ps3:'Revisão com os números e, ao fim das 4 semanas, relatório simples para decidir sem achismo.',
+roiH:'A conta que o dono faz',roiP:'Arraste e veja quanto vale, por mês, segurar alguns alunos novos que hoje somem em silêncio.',
+roiFeeL:'Mensalidade média do aluno',roiSavedL:'Cancelamentos evitados por mês',roiResultL:'Receita recorrente protegida:',
+roiResult2:'É contra esse número que o custo do serviço deve ser comparado — não contra “mais um app”.',perMonth:'/mês',
+rEyebrow:'WEEK2 GYM / Partners · Para o gestor',rH2:'Você enxerga quem ativou, quem voltou <span class="it grad">e quem está sumindo.</span>',
+rP:'Relatório simples, sem dashboard de foguete: as quatro perguntas que importam nas primeiras semanas do aluno novo.',
+repH:'WEEK2 GYM — turma piloto, resumo da semana',repSub:'Exemplo ilustrativo com dados fictícios, no formato do relatório do piloto.',
+kpi1:'alunos convidados',kpi2:'ativaram a jornada',kpi3:'concluíram o 1º treino',kpi4:'em risco de sumir',
+bar1:'Ativação',bar2:'1º treino concluído',bar3:'Retorno semana 2',
+repNote:'Aluno em risco = ativou e não treina há 7+ dias. A lista vai para a sua equipe agir com um toque humano — a tecnologia aponta, a academia acolhe.',
+wlTag:'Depois do piloto',wlH:'White label: WEEK2U com a cara da sua academia',
+wlP:'Nome, logo e cores da sua marca na jornada do aluno no WEEK2U, com “powered by WEEK2 GYM” discreto. Para o aluno, é um benefício da academia dele — não mais um app genérico no celular.',
+msTag:'WEEK2 GYM / Partners · Serviço gerenciado opcional',msH:'A gente opera, você recebe o relatório',
+msP:'No WEEK2 GYM / Partners, operamos por você: newsletter de progresso lembrando o objetivo do aluno, lembretes, acompanhamento de aluno em risco e relatório para o gestor — com a comunicação da sua marca. Custo adicional, só se fizer sentido.',
+faqEyebrow:'Perguntas diretas',faqH2:'O que toda academia <span class="it grad">pergunta antes.</span>',
+q1:'Isso substitui meus professores?',a1:'Não. O WEEK2U cuida do iniciante entre um treino e outro — orientação de execução, constância e progresso. Avaliação, correção presencial e casos especiais continuam com a sua equipe, que ganha tempo para quem mais precisa.',
+q2:'Já tenho app da academia. Preciso trocar?',a2:'Não — e você não precisa trocar de sistema. Seu app atual continua cuidando de acesso, pagamento e agendamento; nada é migrado e sua equipe não aprende ferramenta nova no piloto. O WEEK2 entra na camada que falta: o aluno treina guiado no WEEK2U e você acompanha retenção e risco no WEEK2 GYM / Partners.',q8:'Minha academia é low-cost, de bairro ou do interior. Isso é para mim?',a8:'É exatamente para você. Aluno de academia de bairro ou low-cost merece a mesma jornada guiada dos primeiros 90 dias que o de uma academia premium — e, com mensalidade menor, segurar quem já entrou vale ainda mais. O piloto é pequeno e assistido: começa numa unidade, com uma turma de alunos novos, sem trocar seu sistema.',q9:'Vocês integram com meu sistema? E o white label, já vem?',a9:'No piloto, não — e é de propósito. Começamos sem integração: convite por link/QR e relatório simples, para provar ativação e retorno na semana 2 sem projeto de TI. White label (WEEK2U com nome, logo e cores da sua academia) e integração com sua base vêm depois, se os números do piloto justificarem. Não vendemos como pronto o que ainda é etapa seguinte.',q11:'Quanto custa?',a11:'As condições do piloto fundador são combinadas na conversa de 15 minutos, conforme o tamanho da turma e da unidade — sem amarra depois. A comparação certa é com o custo dos cancelamentos que hoje acontecem em silêncio: use a conta acima e veja quanto vale segurar alguns alunos por mês.',
+q6:'Qual é a diferença entre WEEK2 GYM / Partners e WEEK2U?',a6:'WEEK2 GYM / Partners é o produto da academia: piloto, convites, relatório, aluno em risco, white label e serviço gerenciado. WEEK2U é a experiência do aluno no celular: treino do dia, execução guiada, alternativas, progresso e lembretes. A academia distribui; o aluno treina; o gestor enxerga o resultado.',
+q7:'E depois dos 90 dias, acaba?',a7:'Não. Os primeiros 90 dias são a janela crítica de retenção e a porta de entrada. Depois, o aluno entra na fase Continue do WEEK2U, com novos ciclos de treino e metas, e a academia continua acompanhando retorno e risco pelo WEEK2 GYM.',
+q3:'E a privacidade dos alunos?',a3:'O aluno entra por convite da academia e consente com as mensagens da jornada. Coletamos só o necessário para guiar o treino e gerar o relatório agregado para o gestor — sem vender dados, sem spam.',
+q4:'Quem dá suporte durante o piloto?',a4:'Nós. No piloto fundador o acompanhamento é próximo e assistido: sua equipe recebe a lista de alunos em risco e o relatório; dúvidas do aluno sobre o WEEK2U chegam para a gente.',
+q5:'O que acontece depois dos 15–20 dias?',a5:'Sentamos com os números: ativação, primeiro treino, retorno na semana 2 e alunos em risco. Se fizer sentido, seguimos para o WEEK2U white label e, se quiser, o serviço gerenciado do WEEK2 GYM / Partners. Se não fizer, o piloto encerra sem amarra.',
+finalH:'Janeiro é o mês em que sua academia <span class="it grad">ganha — ou perde — o aluno novo.</span>',
+finalP:'Uma conversa de 15 minutos para entender sua operação e desenhar o piloto fundador. Sem compromisso e sem apresentação de 40 slides.',
+optH:'Optar pelo piloto / pedir a demo',
+optP:'Preencha e a página monta sua mensagem de pedido de piloto/demo, pronta para copiar ou abrir no seu email. É um pedido de conversa — sem compromisso e sem promessa de retenção garantida.',
+fNameL:'Seu nome',fNamePh:'Ex.: Ana Silva',fGymL:'Academia',fGymPh:'Ex.: Academia Exemplo',
+fCityL:'Cidade / país',fCityPh:'Ex.: Cork, Irlanda',fEmailL:'Seu email',fEmailPh:'voce@academia.com',
+fNewL:'Alunos novos por mês (aprox.)',fNewPh:'Ex.: 40',fMsgL:'Mensagem',fOpt:'(opcional)',fMsgPh:'Algo que devemos saber sobre sua academia?',
+msgLabel:'Mensagem gerada (edite à vontade)',copyBtn:'Copiar mensagem',mailBtn:'Abrir no meu email',copied:'Copiado ✓',
+optNote:'Nada é enviado por esta página: você copia ou abre a mensagem no seu email e envia quando quiser. A demo do WEEK2U continua aberta acima, sem login.',
+mailSubject:'WEEK2 GYM / Partners — pedido de piloto/demo',
+foot1:'WEEK2 GYM / Partners para academias · WEEK2U para o aluno.',foot2:'by MyFitRout · demo e relatório com dados fictícios · sem promessa de retenção garantida',founderLabel:'Quem criou o WEEK2',founderH:'“Eu fui o aluno que <span class="it grad">sumiu na semana 2.</span>”',founderP:'Sou o <b>Rafael</b>, brasileiro morando na Irlanda. Comecei como iniciante perdido no salão: na primeira semana a motivação estava alta; depois faltaram rotina, confiança e orientação. <b>Não sou profissional de exercício e não vendo treino</b> — criei a camada de retenção que eu queria ter tido. O <b>WEEK2U</b> guia o aluno nos primeiros 90 dias; o <b>WEEK2 GYM</b> mostra à academia quem está treinando, quem está sumindo e quem precisa de um empurrão.',founderSign:'· fundador do WEEK2 (by MyFitRout)',founderC1:'Não substitui seus professores',founderC2:'Feito a partir da experiência do iniciante',founderC3:'Piloto acompanhado de perto, por mim',emailHint:'Confira o email — parece incompleto.'},
+en:{preview:'<b>Founding pilots open</b> — WEEK2U demo, no login. Try it, then opt in to the pilot below.',brandSub:'Partners · member retention',skip:'Skip to content',navLabel:'Sections',demoRegionLabel:'Interactive WEEK2U demo, no login',squatAlt:'Beginner member doing a dumbbell squat in a gym',metaTitle:'WEEK2 GYM / Partners + WEEK2U — Everyone sells memberships. We help you keep them.',metaDesc:'Assisted 4-week founding pilot: WEEK2U guides new members through their first 90 days and WEEK2 GYM / Partners shows the gym activation, week-two return and at-risk members. Demo, no login.',ogDesc:'Assisted 4-week founding pilot for gyms: WEEK2U guides the new member, WEEK2 GYM shows who activated, who came back in week two and who is disappearing. Demo, no login.',
+nav1:'The two products',nav2:'90-day journey',nav3:'Pilot',nav4:'Report',
+eyebrow:'WEEK2 GYM / Partners · New-member retention',
+h1:'Everyone sells memberships. <span class="it grad">We help you keep them.</span>',
+lede:'Put <b>WEEK2U</b> in your new members’ hands for <b>4 weeks</b> and see the difference on your gym floor.',
+ctaDemo:'▶ Try the demo — WEEK2U, no login',ctaDemo2:'▶ Try the demo',ctaTalk:'Pilot conversation · 15 min',
+demoAvail:'● Demo available now — WEEK2U, no login, no sign-up',
+hp1:'<b>WEEK2 GYM / Partners</b> is for the gym: pilot, reports, at-risk members and white label.',
+hp2:'<b>WEEK2U</b> is for the member: today’s workout, technique, alternatives and progress on their phone.',
+hp3:'The first 90 days are the entry point, not the end: new training cycles follow.',
+demoWho:'WEEK2U · fictional member',demoBadge:'Demo',prev:'← Back',next:'Continue →',restart:'↺ Restart demo',
+demoCaption:'<b>WEEK2U</b> (member) demo, no login, fictional data. The last screen shows the <b>WEEK2 GYM</b> view. Nothing is saved or sent.',
+motLabel:'Motivation × discipline',motH:'Motivation gets them started. <span class="it grad">WEEK2 keeps them going.</span>',motP:'New members don\'t need more motivation. They need a routine they can follow — and a reason to come back in Week 2.',
+prodEyebrow:'One brand, two products',prodH2:'The gym buys retention. <span class="it grad">The member gets guidance.</span>',
+prodP:'WEEK2 is the parent brand. These are not two names for the same thing: one speaks to who pays and manages, the other to who trains.',
+gymFor:'For gyms and partners · B2B',gymRole:'The new-member retention system.',
+gymP:'This is what your gym hires. You invite beginners, track who activated and who is disappearing, and decide from a report — without replacing your access and billing system.',
+gym1:'<b>Founding pilot</b> reviewed after 15–20 days',gym2:'<b>Owner report:</b> activation, week-two return and at-risk members',
+gym3:'<b>Optional white label and managed service</b>, in your gym’s brand',gymCta:'See the gym pilot',
+uFor:'For the end member · via the gym',uRole:'Your first 90 days, guided.',
+uSupport:'WEEK2U puts power and control in members\' hands — so they understand what works for them, and keep coming back.',
+uP:'This is what the member opens on their phone. A training guide built around them: what to do today, how to execute it, what to swap when equipment is busy — and why to come back.',
+u1:'<b>Guided workout of the day:</b> technique, sets, load and rest',u2:'<b>Instant plan B:</b> busy equipment or discomfort',
+u3:'<b>Progress and goal reminders</b> — and new cycles after day 90',uCta:'See the member demo',
+flow1:'1 · Gym invites via <b>WEEK2 GYM</b>',flow2:'2 · Member trains in <b>WEEK2U</b>',flow3:'3 · Owner sees return and risk in <b>WEEK2 GYM</b>',
+diffEyebrow:'Where WEEK2 fits',diffH2:'Your gym already charges and controls the turnstile. <span class="it grad">Who guides the workout?</span>',
+diffP:'These are three different things. WEEK2 doesn’t compete with the first two: <b>WEEK2U</b> closes the gap between the workout sheet and actually doing the exercise, and <b>WEEK2 GYM</b> shows the gym who is about to quit.',
+lvl1Tag:'Level 1 · You have it',lvl1H:'Access & management app',lvl1P:'Turnstile, payments, bookings, membership and announcements.',
+lvl1a:'Gets the member through the door',lvl1b:'Doesn’t teach them to train',lvl1c:'Doesn’t notice who disappeared',
+lvl2Tag:'Level 2 · Partial',lvl2H:'Digital workout sheet',lvl2P:'The trainer builds the plan; the member checks exercises, sets and reps.',
+lvl2a:'Organises what to do',lvl2b:'Member is still alone during execution',lvl2c:'No plan B when equipment is busy',
+lvl3Tag:'Level 3 · WEEK2U + WEEK2 GYM',lvl3H:'Guided execution + retention',lvl3P:'The member trains guided in WEEK2U; the gym follows along in WEEK2 GYM / Partners.',
+lvl3a:'Technique, sets, load and rest, step by step',lvl3b:'Instant alternative: busy equipment or discomfort',lvl3c:'Progress and reminders in WEEK2U; disappearance alerts in WEEK2 GYM',
+jEyebrow:'The beginner journey',jH2:'90 days to build the habit. <span class="it grad">Then new cycles.</span>',
+jP:'January brings the sign-up; week two brings the dropout. The WEEK2U journey crosses that valley with guidance — and day 90 is not the end, it’s the next cycle.',
+s1w:'Day 1',s1p:'Short onboarding: goal, level, available days and limitations. First workout already scheduled.',
+s2w:'Weeks 1–2',s2p:'Guided sessions and a light check-in to win Week 2: the member finishes knowing what they did — and when they’re back.',
+s3w:'Day 30',s3p:'Progress review against the stated goal. Load and routine adjusted.',
+s4w:'Day 60',s4p:'Planned progression and a progress newsletter in your gym’s brand.',
+s5w:'Day 90',s5p:'First cycle closes and a new goal is set. Not a goodbye — the turn into the Continue phase.',
+s6w:'Day 91+ · Continue',s6p:'New WEEK2U cycles — strength, hypertrophy, conditioning or maintenance — while WEEK2 GYM keeps showing the gym return and risk.',
+pEyebrow:'Assisted founding pilot · 4 weeks',pH2:'Test it with January’s new members. <span class="it grad">Decide with numbers, not guesses.</span>',
+pilotH:'Assisted founding pilot — 4 weeks',
+pilotP:'Through WEEK2 GYM / Partners, you invite January’s beginners into WEEK2U — as many as is viable, up to an agreed cap so we can support them properly (we suggest up to 50 per location). We run the member journey; you follow the report.',
+pilot1:'<b>Review after 15–20 days:</b> activation, first workout completed, week-two return and at-risk members.',
+pilot2:'<b>No system swap:</b> WEEK2 sits alongside your access and management app.',
+pilot3:'<b>No lock-in:</b> if the numbers don’t convince you, the pilot ends and you keep the report.',
+pilot4:'<b>Next step, if it works:</b> white-label WEEK2U with your gym’s name, logo and colours.',
+pilotCta:'Opt in to the founding pilot',ctaOptin:'Opt in to the founding pilot ↓',
+pilotNote:'<b>No promise of guaranteed retention</b> — nobody honest makes one. What we do promise: close support, simple metrics, and measuring with you where new members are dropping off.',pm1:'Activation',pm1s:'how many invitees joined',pm2:'Workout #1',pm2s:'how many completed the first session',pm3:'Week-two return',pm3s:'how many came back through the dropout valley',pm4:'At risk',pm4s:'who disappeared — and who was won back',ps1w:'Week 0',ps1:'Invitation by link/QR for your location; the member joins already linked to the pilot cohort.',ps2w:'Weeks 1–4',ps2:'Assisted check-ins and an at-risk list so your team can act with a human touch.',ps3w:'Day 15–20',ps3:'Review with the numbers and, at the end of 4 weeks, a simple report to decide without guessing.',
+roiH:'The maths owners do',roiP:'Drag and see what it’s worth per month to hold on to a few new members who currently vanish quietly.',
+roiFeeL:'Average monthly membership',roiSavedL:'Cancellations avoided per month',roiResultL:'Recurring revenue protected:',
+roiResult2:'That’s the number the service cost should be compared against — not “another app”.',perMonth:'/month',
+rEyebrow:'WEEK2 GYM / Partners · For the owner',rH2:'You see who activated, who came back <span class="it grad">and who is disappearing.</span>',
+rP:'A simple report, no rocket-ship dashboard: the four questions that matter in a new member’s first weeks.',
+repH:'WEEK2 GYM — pilot cohort, weekly summary',repSub:'Illustrative example with fictional data, in the pilot report format.',
+kpi1:'members invited',kpi2:'activated the journey',kpi3:'completed workout #1',kpi4:'at risk of disappearing',
+bar1:'Activation',bar2:'First workout done',bar3:'Week-two return',
+repNote:'At-risk member = activated and hasn’t trained in 7+ days. The list goes to your team for a human touch — technology points, the gym welcomes.',
+wlTag:'After the pilot',wlH:'White label: WEEK2U with your gym’s face on it',
+wlP:'Your name, logo and colours across the member’s WEEK2U journey, with a discreet “powered by WEEK2 GYM”. To the member, it’s a benefit from their gym — not another generic app on their phone.',
+msTag:'WEEK2 GYM / Partners · Optional managed service',msH:'We operate it, you get the report',
+msP:'With WEEK2 GYM / Partners we operate it for you: progress newsletter reminding members of their goal, reminders, at-risk follow-up and an owner report — in your brand’s voice. Paid add-on, only if it makes sense.',
+faqEyebrow:'Straight questions',faqH2:'What every gym <span class="it grad">asks first.</span>',
+q1:'Does this replace my trainers?',a1:'No. WEEK2U looks after the beginner between sessions — execution guidance, consistency and progress. Assessments, in-person correction and special cases stay with your team, who gain time for those who need it most.',
+q2:'We already have a gym app. Do we need to switch?',a2:'No — and you don’t need to change systems. Your current app keeps handling access, payments and bookings; nothing is migrated and your team learns no new tool during the pilot. WEEK2 fills the missing layer: members train guided in WEEK2U and you track retention and risk in WEEK2 GYM / Partners.',q8:'We’re a low-cost, neighbourhood or regional gym. Is this for us?',a8:'It is exactly for you. Members of a neighbourhood or low-cost gym deserve the same guided first-90-days journey as a premium gym’s — and with a lower membership fee, keeping the members you already won matters even more. The pilot is small and assisted: one location, one cohort of new members, no system swap.',q9:'Do you integrate with our system? Is white label included already?',a9:'Not in the pilot — on purpose. We start with no integration: link/QR invitation and a simple report, to prove activation and week-two return without an IT project. White label (WEEK2U with your gym’s name, logo and colours) and integration with your member base come afterwards, if the pilot numbers justify them. We don’t sell as ready what is still a next step.',q11:'What does it cost?',a11:'Founding-pilot terms are agreed in the 15-minute conversation, based on cohort and location size — with no lock-in afterwards. The right comparison is the cost of cancellations that currently happen in silence: use the maths above and see what holding on to a few members a month is worth.',
+q6:'What’s the difference between WEEK2 GYM / Partners and WEEK2U?',a6:'WEEK2 GYM / Partners is the gym’s product: pilot, invitations, reports, at-risk members, white label and managed service. WEEK2U is the member’s phone experience: workout of the day, guided execution, alternatives, progress and reminders. The gym distributes; the member trains; the owner sees the result.',
+q7:'And after 90 days, does it end?',a7:'No. The first 90 days are the critical retention window and the entry point. After that, the member moves into WEEK2U’s Continue phase, with new training cycles and goals, and the gym keeps tracking return and risk in WEEK2 GYM.',
+q3:'What about member privacy?',a3:'Members join by gym invitation and consent to journey messages. We collect only what’s needed to guide training and produce the aggregated owner report — no data selling, no spam.',
+q4:'Who provides support during the pilot?',a4:'We do. The founding pilot is closely assisted: your team gets the at-risk list and the report; member questions about WEEK2U come to us.',
+q5:'What happens after the 15–20 days?',a5:'We sit down with the numbers: activation, first workout, week-two return and at-risk members. If it makes sense, we move to white-label WEEK2U and, if you want, the WEEK2 GYM / Partners managed service. If not, the pilot ends with no strings.',
+finalH:'January is the month your gym <span class="it grad">wins — or loses — the new member.</span>',
+finalP:'A 15-minute conversation to understand your operation and design the founding pilot. No commitment, no 40-slide deck.',
+optH:'Opt in to the pilot / request the demo',
+optP:'Fill this in and the page builds your pilot/demo request message, ready to copy or open in your email. It’s a request for a conversation — no commitment, and no promise of guaranteed retention.',
+fNameL:'Your name',fNamePh:'E.g. Ana Silva',fGymL:'Gym',fGymPh:'E.g. Example Gym',
+fCityL:'City / country',fCityPh:'E.g. Cork, Ireland',fEmailL:'Your email',fEmailPh:'you@gym.com',
+fNewL:'New members per month (approx.)',fNewPh:'E.g. 40',fMsgL:'Message',fOpt:'(optional)',fMsgPh:'Anything we should know about your gym?',
+msgLabel:'Generated message (edit freely)',copyBtn:'Copy message',mailBtn:'Open in my email',copied:'Copied ✓',
+optNote:'Nothing is sent by this page: you copy the message or open it in your email and send it when you choose. The WEEK2U demo stays open above, no login needed.',
+mailSubject:'WEEK2 GYM / Partners — pilot/demo request',
+foot1:'WEEK2 GYM / Partners for gyms · WEEK2U for the member.',foot2:'by MyFitRout · demo and report use fictional data · no promise of guaranteed retention',founderLabel:'Who built WEEK2',founderH:'“I was the member who <span class="it grad">disappeared in week two.</span>”',founderP:'I’m <b>Rafael</b>, a Brazilian living in Ireland. I started as a beginner lost on the gym floor: motivation was high in week one, then routine, confidence and guidance were missing. <b>I’m not a fitness professional and I’m not selling workouts</b> — I built the retention layer I wish I’d had. <b>WEEK2U</b> guides the member through their first 90 days; <b>WEEK2 GYM</b> shows the gym who is training, who is drifting, and who needs a nudge.',founderSign:'· founder of WEEK2 (by MyFitRout)',founderC1:'Doesn’t replace your trainers',founderC2:'Built from the beginner’s experience',founderC3:'Pilot closely supported, by me',emailHint:'Check that email — it looks incomplete.'}
+};
+var lang='pt';
+function t(k){return I18N[lang][k]||k}
+function applyLang(l){lang=l;document.documentElement.lang=(l==='pt'?'pt-BR':'en');
+ document.querySelectorAll('[data-i18n]').forEach(function(el){el.innerHTML=t(el.getAttribute('data-i18n'))});
+ document.querySelectorAll('[data-i18n-ph]').forEach(function(el){el.placeholder=t(el.getAttribute('data-i18n-ph'))});
+ document.getElementById('langPt').setAttribute('aria-pressed',l==='pt');
+ document.getElementById('langEn').setAttribute('aria-pressed',l==='en');
+ document.title=t('metaTitle');
+ document.getElementById('metaDesc').content=t('metaDesc');
+ document.getElementById('ogTitle').content=t('metaTitle');
+ document.getElementById('twTitle').content=t('metaTitle');
+ document.getElementById('ogDesc').content=t('ogDesc');
+ document.getElementById('twDesc').content=t('ogDesc');
+ document.getElementById('ogLocale').content=(l==='pt'?'pt_BR':'en_GB');
+ document.getElementById('mainNav').setAttribute('aria-label',t('navLabel'));
+ document.getElementById('demoRegion').setAttribute('aria-label',t('demoRegionLabel'));
+ document.getElementById('squatImg').alt=t('squatAlt');
+ updateOptin();updateRoi();renderDemo();}
+function val(id){var v=document.getElementById(id).value.trim();return v}
+function updateOptin(){
+ var name=val('fName'),gym=val('fGym'),city=val('fCity'),email=val('fEmail'),nw=val('fNew'),extra=val('fMsg'),lines;
+ if(lang==='pt'){
+  lines=['Olá! Sou '+(name||'[seu nome]')+(gym?', da academia '+gym:'')+(city?' ('+city+')':'')+'.',
+   'Vi a demo do WEEK2U e quero optar pelo piloto do WEEK2 GYM / Partners para alunos novos (4 semanas, com revisão em 15–20 dias) — ou, se preferirem, começar por uma conversa de 15 minutos sobre a demo.',
+   nw?'Recebemos cerca de '+nw+' alunos novos por mês.':'',
+   extra?'Mensagem: '+extra:'',
+   email?'Meu email: '+email:'',
+   'Podemos falar esta semana? Obrigado!'];
+ }else{
+  lines=['Hi! I’m '+(name||'[your name]')+(gym?', from '+gym:'')+(city?' ('+city+')':'')+'.',
+   'I tried the WEEK2U demo and I’d like to opt in to the WEEK2 GYM / Partners pilot for new members (4 weeks, reviewed after 15–20 days) — or start with a 15-minute conversation about the demo, if you prefer.',
+   nw?'We get roughly '+nw+' new members per month.':'',
+   extra?'Message: '+extra:'',
+   email?'My email: '+email:'',
+   'Can we speak this week? Thanks!'];
+ }
+ var msg=lines.filter(Boolean).join('\n');
+ document.getElementById('pilotMsg').value=msg;
+ document.getElementById('mailMsg').href='mailto:?subject='+encodeURIComponent(t('mailSubject'))+'&body='+encodeURIComponent(msg);
+}
+['fName','fGym','fCity','fEmail','fNew','fMsg'].forEach(function(id){
+ document.getElementById(id).addEventListener('input',updateOptin)});
+document.getElementById('fEmail').addEventListener('input',function(){
+ var v=this.value.trim(),bad=v.length>0&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),hint=document.getElementById('emailHint');
+ this.setAttribute('aria-invalid',bad?'true':'false');
+ hint.textContent=bad?t('emailHint'):'';hint.hidden=!bad;});
+document.getElementById('optin').addEventListener('submit',function(e){
+ e.preventDefault();document.getElementById('copyMsg').focus();});
+document.getElementById('langPt').addEventListener('click',function(){applyLang('pt')});
+document.getElementById('langEn').addEventListener('click',function(){applyLang('en')});
+function updateRoi(){var fee=+document.getElementById('roiFee').value,saved=+document.getElementById('roiSaved').value;
+ document.getElementById('roiFeeOut').textContent='€'+fee;
+ document.getElementById('roiSavedOut').textContent=saved;
+ document.getElementById('roiResult').textContent='€'+(fee*saved)+t('perMonth');}
+document.getElementById('roiFee').addEventListener('input',updateRoi);
+document.getElementById('roiSaved').addEventListener('input',updateRoi);
+document.getElementById('copyMsg').addEventListener('click',function(){
+ var ta=document.getElementById('pilotMsg');ta.select();
+ function done(){var c=document.getElementById('copied');c.hidden=false;setTimeout(function(){c.hidden=true},2500)}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(done,function(){document.execCommand('copy');done()})}
+ else{document.execCommand('copy');done()}});
+var step=0,setsDone=0,restTimer=null;
+var D={
+pt:{titles:['Marina, 34 — semana 1','Treino de hoje','Executando agora','E se der problema?','Sua semana','Mensagem de progresso','Visão WEEK2 GYM'],
+goalL:'Objetivo dela',goals:['Perder peso','Ganhar força','Criar o hábito'],daysL:'Dias que ela consegue vir',days:['Seg','Qua','Sex'],
+onbP:'Onboarding de 2 minutos no WEEK2U, a partir do convite da academia. A jornada lembra esse objetivo em cada mensagem — é ele que puxa a Marina de volta na semana 3.',
+todayP:'<b>Corpo todo · 35 min</b> — pensado para quem está começando, sem fila de aparelhos complexos.',
+ex:[['Agachamento no banco','3 × 10 · descanso 60s'],['Remada na máquina','3 × 12 · descanso 60s'],['Supino na máquina','2 × 10 · descanso 60s'],['Caminhada inclinada','8 min · ritmo leve']],
+startBtn:'Começar pelo agachamento →',
+execName:'Agachamento no banco',presc:'3 séries × 10 repetições',cue:'<b>Técnica:</b> pés na largura do quadril, desça até tocar o banco sem sentar, joelhos acompanhando a ponta dos pés.',
+setBtn:'Concluir série',restL:'Descanso',doneAll:'Treino registrado ✓',
+altP:'O iniciante não trava esperando aparelho nem treina com dor. Um toque e a jornada adapta — sem vergonha de perguntar.',
+altBusy:'Aparelho ocupado',altBusyS:'Trocar por alternativa equivalente agora',
+altPain:'Senti desconforto',altPainS:'Versão mais leve + aviso para a equipe',
+altBusyR:'<b>Trocado:</b> agachamento livre com apoio — mesmo padrão de movimento, mesma série.',
+altPainR:'<b>Ajustado:</b> amplitude reduzida e carga menor. A equipe da academia foi avisada pelo WEEK2 GYM para acompanhar a Marina.',
+progP:'<b>2 de 3 treinos</b> esta semana. Faltou um? A jornada remarca sem culpa — constância vence perfeição.',
+progGoal:'“Criar o hábito” — dia 12 de 90 · depois, novos ciclos',
+mailFrom:'Da sua academia · via WEEK2U',mailH:'Marina, você já fez 2 treinos esta semana 💪',
+mailP:'Você começou querendo criar o hábito — e está cumprindo. Próximo treino: sexta, corpo todo, 35 min. A gente te espera!',
+mailSig:'Equipe da sua academia',
+ownerP:'O que o gestor vê no WEEK2 GYM / Partners (dados fictícios):',
+ownerK:[['31','ativaram'],['26','1º treino'],['4','em risco']],
+risk1:'<b>4 alunos em risco</b><span>sem treinar há 7+ dias</span>',
+ownerNote:'A lista com nomes vai para a equipe fazer o contato humano. É aqui que a retenção acontece.'},
+en:{titles:['Marina, 34 — week 1','Today’s workout','Doing it now','What if something’s off?','Your week','Progress message','WEEK2 GYM view'],
+goalL:'Her goal',goals:['Lose weight','Get stronger','Build the habit'],daysL:'Days she can come',days:['Mon','Wed','Fri'],
+onbP:'Two-minute WEEK2U onboarding from the gym’s invitation. The journey recalls this goal in every message — it’s what pulls Marina back in week 3.',
+todayP:'<b>Full body · 35 min</b> — designed for a beginner, no queue for complex machines.',
+ex:[['Bench squat','3 × 10 · 60s rest'],['Machine row','3 × 12 · 60s rest'],['Machine chest press','2 × 10 · 60s rest'],['Incline walk','8 min · easy pace']],
+startBtn:'Start with the squat →',
+execName:'Bench squat',presc:'3 sets × 10 reps',cue:'<b>Technique:</b> feet hip-width apart, lower until you touch the bench without sitting, knees tracking over toes.',
+setBtn:'Complete set',restL:'Rest',doneAll:'Workout logged ✓',
+altP:'Beginners don’t stall waiting for equipment or train through pain. One tap and the journey adapts — no embarrassment about asking.',
+altBusy:'Equipment is busy',altBusyS:'Swap to an equivalent alternative now',
+altPain:'I felt discomfort',altPainS:'Lighter version + note to the team',
+altBusyR:'<b>Swapped:</b> supported free squat — same movement pattern, same set.',
+altPainR:'<b>Adjusted:</b> shorter range, lighter load. The gym team was notified via WEEK2 GYM to check in with Marina.',
+progP:'<b>2 of 3 workouts</b> this week. Missed one? The journey reschedules without guilt — consistency beats perfection.',
+progGoal:'“Build the habit” — day 12 of 90 · then new cycles',
+mailFrom:'From your gym · via WEEK2U',mailH:'Marina, you’ve done 2 workouts this week 💪',
+mailP:'You started wanting to build the habit — and you’re doing it. Next session: Friday, full body, 35 min. See you there!',
+mailSig:'Your gym team',
+ownerP:'What the owner sees in WEEK2 GYM / Partners (fictional data):',
+ownerK:[['31','activated'],['26','workout #1'],['4','at risk']],
+risk1:'<b>4 members at risk</b><span>no workout in 7+ days</span>',
+ownerNote:'The named list goes to the team for a human check-in. That’s where retention actually happens.'}
+};
+function d(){return D[lang]}
+function chips(items,sel){return '<div class="chips">'+items.map(function(x,i){
+ return '<button type="button" class="chip" aria-pressed="'+(i===sel)+'">'+x+'</button>'}).join('')+'</div>'}
+function renderDemo(){
+ var x=d(),body=document.getElementById('demoBody');
+ document.getElementById('demoTitle').textContent=x.titles[step];
+ var dots=document.getElementById('demoDots');dots.innerHTML='';
+ for(var i=0;i<7;i++){(function(i){var b=document.createElement('button');b.type='button';
+  b.setAttribute('aria-label','Demo step '+(i+1));b.setAttribute('aria-current',i===step);
+  b.innerHTML='<i></i>';b.addEventListener('click',function(){step=i;renderDemo()});dots.appendChild(b)})(i)}
+ document.getElementById('demoPrev').disabled=(step===0);
+ document.getElementById('demoPrev').style.opacity=(step===0?.45:1);
+ document.getElementById('demoNext').textContent=(step===6?t('restart'):t('next'));
+ if(restTimer){clearInterval(restTimer);restTimer=null}
+ if(step===0){body.innerHTML='<div class="mini-label">'+x.goalL+'</div>'+chips(x.goals,2)+
+  '<div class="mini-label">'+x.daysL+'</div>'+chips(x.days,-1).replace(/aria-pressed="false"/g,'aria-pressed="true"')+
+  '<p>'+x.onbP+'</p>';
+  body.querySelectorAll('.chips').forEach(function(group){
+   group.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
+    group.querySelectorAll('.chip').forEach(function(o){o.setAttribute('aria-pressed','false')});
+    c.setAttribute('aria-pressed','true')})})});}
+ else if(step===1){body.innerHTML='<p>'+x.todayP+'</p><div class="ex-list">'+x.ex.map(function(e,i){
+   return '<div class="ex"><div class="num">'+(i+1)+'</div><div><div class="nm">'+e[0]+'</div><div class="dt">'+e[1]+'</div></div></div>'}).join('')+
+  '</div><button type="button" class="btn violet" id="startEx" style="width:100%;margin-top:16px">'+x.startBtn+'</button>';
+  document.getElementById('startEx').addEventListener('click',function(){step=2;renderDemo()});}
+ else if(step===2){body.innerHTML='<div class="big-ex"><div class="nm">'+x.execName+'</div><div class="presc">'+x.presc+'</div>'+
+  '<div class="sets">'+[1,2,3].map(function(n){return '<div class="set'+(n<=setsDone?' done':'')+'">'+(n<=setsDone?'✓':n)+'</div>'}).join('')+'</div>'+
+  '<div class="timer" id="timer"></div>'+
+  '<button type="button" class="btn amber" id="setBtn" style="width:100%">'+(setsDone>=3?x.doneAll:x.setBtn+' '+(setsDone+1)+'/3')+'</button>'+
+  '<div class="cue">'+x.cue+'</div></div>';
+  document.getElementById('setBtn').addEventListener('click',function(){
+   if(setsDone>=3){step=3;renderDemo();return}
+   setsDone++;renderDemo();
+   if(setsDone<3){var s=60,el=document.getElementById('timer');
+    el.textContent=x.restL+' 1:00';
+    restTimer=setInterval(function(){s--;if(s<=0){clearInterval(restTimer);restTimer=null;el.textContent='';return}
+     el.textContent=x.restL+' 0:'+(s<10?'0':'')+s},1000)}});}
+ else if(step===3){body.innerHTML='<p>'+x.altP+'</p>'+
+  '<button type="button" class="alt-btn" id="altBusy">'+x.altBusy+'<span>'+x.altBusyS+'</span></button>'+
+  '<button type="button" class="alt-btn" id="altPain">'+x.altPain+'<span>'+x.altPainS+'</span></button>'+
+  '<div id="altOut"></div>';
+  document.getElementById('altBusy').addEventListener('click',function(){
+   document.getElementById('altOut').innerHTML='<div class="cue">'+x.altBusyR+'</div>'});
+  document.getElementById('altPain').addEventListener('click',function(){
+   document.getElementById('altOut').innerHTML='<div class="cue">'+x.altPainR+'</div>'});}
+ else if(step===4){var days=(lang==='en'?['M','T','W','T','F','S','S']:['S','T','Q','Q','S','S','D']);
+  body.innerHTML='<div class="week">'+days.map(function(dd,i){
+   return '<div class="day'+(i===0||i===2?' done':i===4?' today':'')+'">'+(i===0||i===2?'✓':dd)+'</div>'}).join('')+'</div>'+
+  '<p>'+x.progP+'</p><div class="mini-label">'+x.progGoal+'</div>'+
+  '<div class="progress-track"><i style="width:13%"></i></div><p>12 / 90</p>';}
+ else if(step===5){body.innerHTML='<div class="mail"><div class="from">'+x.mailFrom+'</div><h4>'+x.mailH+'</h4><p>'+x.mailP+'</p><div class="sig">'+x.mailSig+'</div></div>';}
+ else{body.innerHTML='<p>'+x.ownerP+'</p><div class="kpis" style="grid-template-columns:repeat(3,1fr)">'+
+  x.ownerK.map(function(k){return '<div class="kpi"><div class="n">'+k[0]+'</div><div class="l">'+k[1]+'</div></div>'}).join('')+'</div>'+
+  '<div class="risk">'+x.risk1+'</div><p style="margin-top:12px">'+x.ownerNote+'</p>';}
+}
+document.getElementById('demoNext').addEventListener('click',function(){
+ step=(step===6?0:step+1);if(step===0)setsDone=0;renderDemo()});
+document.getElementById('demoPrev').addEventListener('click',function(){
+ if(step>0){step--;renderDemo()}});
+applyLang('pt');
+</script>
+</body>
+</html>
